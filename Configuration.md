@@ -6,7 +6,7 @@ You can customize albafetch through a configuration file. There are multiple loc
 * `$HOME/.config/albafetch/albafetch.conf`
 * `/etc/xdg/albafetch.conf`
 
-A custom file can also be given using the `--config` [argument](https://github.com/alba4k/albafetch/wiki/CommandLineArguments).
+A custom file can also be given using the `--config` [argument](https://github.com/alba4k/albafetch/wiki/Command-Line-Arguments).
 
 
 ## Syntax
