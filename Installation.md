@@ -1,3 +1,4 @@
+For more regarding dependencies, see the [Dependencies](https://github.com/alba4k/albafetch/wiki/Dependencies) page.
 
 ## Arch Linux
 An AUR package is available, [albafetch-git](https://aur.archlinux.org/packages/albafetch-git).
