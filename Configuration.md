@@ -26,6 +26,11 @@ I might also make the parser stricter in the future and configs written this way
 Also, any `~` that you may want to use will **NOT** get expanded to the value of `$HOME` and will instead be parsed as they are. If you want to reference your home directory inside of this config file (e.g. to specify the path to a custom ascii art) you will have to do so explicitly. 
 
 ## Variables
+
+<details>
+
+<summary>CLICK TO EXPAND THE FULL LIST</summary>
+
 | Variable              | Type       | Default Value | Description |
 | ---                   | ---        | ---           | --- |
 | `align_infos`         | `bool`     | `"false"`     | Left-alligns infos |
@@ -99,6 +104,8 @@ Also, any `~` that you may want to use will **NOT** get expanded to the value of
 | `colors_light_prefix` | `str [64]` | `""`           | String printed before `light_colors` modules |
 | `col_block_str`       | `str [24]` | `"   "`          | String used to display each color |
 | `col_background`      | `bool`     | `"true"`         | Selects what escape sequence is used to color `col_block_str` |
+
+</details>
 
 A specific option that's worth spending some extra time talking about is `ascii_art`. This option expects the path to a file that contains a custom logo. Its syntax is really straight-forward: You can specify up to 40 lines you want to use as logo (which can not be longer than 256 bytes long, including the closing null character. Note that Unicode characters will be bigger than 1B), and eventually a color on the first line. Anything that's not recognized as a color ("colors" are defined as black, red, green, yellow, blue, purple, cyan, gray or white) Will be considered the first line of the logo.
 
