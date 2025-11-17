@@ -27,9 +27,10 @@ Also, any `~` that you may want to use will **NOT** get expanded to the value of
 
 ## Variables
 
+Here is a list of all accepted config variables:
 <details>
 
-<summary>CLICK TO EXPAND THE FULL LIST</summary>
+<summary>CLICK TO EXPAND</summary>
 
 | Variable              | Type       | Default Value | Description |
 | ---                   | ---        | ---           | --- |
@@ -120,23 +121,59 @@ fourth_line
 
 This file should **NOT** end with a new line, and every logo line should be equally long (you can achieve this simply by adding spaces at the end of the shorter lines), or albafetch will have alignment problems. There is no way to add comments in this file, everything will be used exactly as it is written (except some escape sequences, more about this further down).
 
-The config can also contain an ordered array of the modules that you want albafetch to print. The array has a vastly different syntax in the config, as shown here:
+The config can also contain an ordered whitespace-separated list of the modules that you want albafetch to print. The array has a different syntax in the config, as shown here:
 ```
 modules = {
-    "module1",
-    "module2",
-    "module3",
+    "module1"
+    "module2"
+    "module3"
 }
 ```
-You can found a list of the accepted modules inside of [the default config](albafetch.conf). Any other value will be considered as plain text (and will be printed as-is, with no label nor dash).
+
+The following modules are supported, while others will be treated as strings and printed as they are:
+<details>
+
+<summary>CLICK TO EXPAND</summary>
+| Module | Description |
+| ---    | ---         |
+| `title` | a small `user@hostname` title |
+| `uptime` | current uptime |
+| `os` | current OS |
+| `kernel` | kernel version |
+| `desktop` | running desktop environment or compositor |
+| `shell` | name of the parent process |
+| `login_shell` | login shell |
+| `term` | used terminal |
+| `packages` | installed packages |
+| `host` | host machine name |
+| `cpu` | processor name |
+| `gpu` | gpu name |
+| `memory` | total and used ram |
+| `swap` | total and used swap |
+| `user` | username |
+| `hostname` | hostname |
+| `gtk_theme` | current gtk theme |
+| `icon_theme` | current icon theme (gtk) |
+| `cursor_theme` | current cursor theme (gtk) |
+| `bios` | bios vendor and version |
+| `public_ip` | current public IP |
+| `local_ip` | current local IP(s) |
+| `pwd` | working directory |
+| `date` | date and time |
+| `battery` | battery percentage and status |
+| `separator` | a small separator (of the same length as the previous line) |
+| `space` | an empty line |
+| `colors` | the terminal colours |
+| `light_colors` | the light versions of the terminal colours |
+
+</details>
 
 To parse this section, albafetch first locates a string matching `modules` in the config file, takes the part between the following curly braces, and reads the text between the following pairs of quotation marks.
-As for normal options, this allows some weird formats, like `modules{"module1""module2""module3"}`, but I also invite anyone to consider the parsing of similar strings undefined behavior.
 
-Anything that doesn't match what the parser is looking for will be ignored, but the usage of explicit comments is encouraged: whatever stands between a `;` or an `#` and the end of the line will not be read as part of the config. You can, however, still freely use `#` and `;` in your config, as they will **not** be considered when enclosed in a string (between a pair of `"`).
-There is currently no way to use multi-line comments. 
+Anything that doesn't match what the parser is looking for will be ignored, but the usage of explicit comments is encouraged: whatever stands between a `;` or an `#` and the end of the line will not be read as part of the config. You can, however, still freely use `#` and `;` in your config, as they will **NOT** be removed when enclosed in a string (that is, between a pair of quotation marks).
+There is currently no way to have multi-line comments. 
 
-When albafetch parses a file (config or custom ascii art), it will also automatically unescape some escape sequences, like the following table shows:
+When albafetch parses a file (config or custom ascii art), it will also automatically unescape certain escape sequences, the following:
 | File content | How it will be parsed |
 | ---          | ---                   |
 | "\\e"        | '\\033' (ANSI escape) |
