@@ -134,37 +134,38 @@ The following modules are supported, while others will be treated as strings and
 <details>
 
 <summary>CLICK TO EXPAND</summary>
+
 | Module | Description |
 | ---    | ---         |
-| `title` | a small `user@hostname` title |
-| `uptime` | current uptime |
-| `os` | current OS |
-| `kernel` | kernel version |
-| `desktop` | running desktop environment or compositor |
-| `shell` | name of the parent process |
-| `login_shell` | login shell |
-| `term` | used terminal |
-| `packages` | installed packages |
-| `host` | host machine name |
-| `cpu` | processor name |
-| `gpu` | gpu name |
-| `memory` | total and used ram |
-| `swap` | total and used swap |
-| `user` | username |
-| `hostname` | hostname |
-| `gtk_theme` | current gtk theme |
-| `icon_theme` | current icon theme (gtk) |
-| `cursor_theme` | current cursor theme (gtk) |
-| `bios` | bios vendor and version |
-| `public_ip` | current public IP |
-| `local_ip` | current local IP(s) |
-| `pwd` | working directory |
-| `date` | date and time |
-| `battery` | battery percentage and status |
-| `separator` | a small separator (of the same length as the previous line) |
-| `space` | an empty line |
-| `colors` | the terminal colours |
-| `light_colors` | the light versions of the terminal colours |
+| `title` | A small `user@hostname` title |
+| `uptime` | Current uptime |
+| `os` | Current OS |
+| `kernel` | Kernel version |
+| `desktop` | Running desktop environment or compositor |
+| `shell` | Name of the parent process |
+| `login_shell` | Login shell |
+| `term` | Used terminal |
+| `packages` | Installed packages |
+| `host` | Host machine name |
+| `cpu` | Processor name |
+| `gpu` | GPU name |
+| `memory` | Total and used ram |
+| `swap` | Total and used swap |
+| `user` | Username |
+| `hostname` | Hostname |
+| `gtk_theme` | Current GTK theme |
+| `icon_theme` | Current icon theme (GTK) |
+| `cursor_theme` | Current cursor theme (GTK) |
+| `bios` | BIOS vendor and version (Linux only) |
+| `public_ip` | Current public IP |
+| `local_ip` | Current local IP(s) |
+| `pwd` | Working directory |
+| `date` | Date and time |
+| `battery` | Battery percentage and status (Linux only) |
+| `separator` | A small separator (of the same length as the previous line) |
+| `space` | An empty line |
+| `colors` | The terminal colors |
+| `light_colors` | The light versions of the terminal colors |
 
 </details>
 
