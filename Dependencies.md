@@ -3,12 +3,11 @@
 These will usually also install the relative [runtime dependencies](#runtime-dependencies).
 Dependencies marked with an asterisk are optional. This means that if they're not installed at compile-time, albafetch will be compiled with custom implementations of some functions.
 
-* [libpci](https://github.com/pciutils/pciutils)\*:
+* [vulkan](https://vulkan.org/):
   Used to get gpu information
-	- On Arch Linux, [pciutils](https://archlinux.org/packages/core/x86_64/pciutils)
-	- On Debian, [libpci-dev](https://packages.debian.org/bookworm/libpci-dev)
-	- On Fedora, [pciutils-devel](https://packages.fedoraproject.org/pkgs/pciutils/pciutils-devel)
-	- On Alpine Linux, [pciutils-dev](https://pkgs.alpinelinux.org/package/edge/main/x86_64/pciutils-dev)
+	- On Arch Linux, [vulkan-headers](https://archlinux.org/packages/core/x86_64/pciutils)
+	- On Debian, [libvulkan-dev](https://packages.debian.org/bookworm/libpci-dev)
+	- On Fedora, [vulkan-headers](https://packages.fedoraproject.org/pkgs/pciutils/pciutils-devel)
 * [sqlite3](https://www.sqlite.org):
   Used to gather the amount of installed rpm packages
   - On Arch Linux, [sqlite](https://archlinux.org/packages/core/x86_64/sqlite)
@@ -34,10 +33,7 @@ I would like to eventually remove those, by checking at runtime if they are inst
 Dependencies marked with an asterisk are optional. This means that if not installed at compile-time, albafetch will be compiled with custom implementations of the functions used. If the binary was compiled with the dependency installed, however, it will be needed at runtime too.
 
 * [libpci](https://github.com/pciutils/pciutils)\*:
-	- On Arch Linux, [pciutils](https://archlinux.org/packages/core/x86_64/pciutils)
-	- On Debian, [libpci3](https://packages.debian.org/buster/libpci3)
-	- On Fedora, [pciutils-libs](https://packages.fedoraproject.org/pkgs/pciutils/pciutils-libs)
-  - On Alpine Linux, [pciutils-dev](https://pkgs.alpinelinux.org/package/edge/main/x86_64/pciutils)
+  - Usually depends on GPU manufacturer
 * [sqlite3](https://www.sqlite.org):
   - On Arch Linux, [sqlite](https://archlinux.org/packages/core/x86_64/sqlite/)
   - On Debian, [sqlite3](https://packages.debian.org/bookworm/sqlite3)
