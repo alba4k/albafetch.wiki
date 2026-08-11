@@ -3,7 +3,7 @@
 These will usually also install the relative [runtime dependencies](#runtime-dependencies).
 Dependencies marked with an asterisk are optional. This means that if they're not installed at compile-time, albafetch will be compiled with custom implementations of some functions.
 
-* [vulkan](https://vulkan.org/):
+* [vulkan](https://vulkan.org):
   Used to get gpu information
 	- On Arch Linux, [vulkan-headers](https://archlinux.org/packages/core/x86_64/pciutils)
 	- On Debian, [libvulkan-dev](https://packages.debian.org/bookworm/libpci-dev)
@@ -32,7 +32,7 @@ Dependencies marked with an asterisk are optional. This means that if they're no
 I would like to eventually remove those, by checking at runtime if they are installed and avoid using them them if they're not.
 Dependencies marked with an asterisk are optional. This means that if not installed at compile-time, albafetch will be compiled with custom implementations of the functions used. If the binary was compiled with the dependency installed, however, it will be needed at runtime too.
 
-* [libpci](https://github.com/pciutils/pciutils)\*:
+* [vulkan](https://vulkan.org):
   - Usually depends on GPU manufacturer
 * [sqlite3](https://www.sqlite.org):
   - On Arch Linux, [sqlite](https://archlinux.org/packages/core/x86_64/sqlite/)
